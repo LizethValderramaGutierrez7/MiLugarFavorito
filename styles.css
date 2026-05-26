@@ -1,0 +1,35 @@
+h1 {
+    font-size: 50px;
+    color: aquamarine
+}
+
+.centro {
+    text-align: center;
+}
+
+.negrita {
+    font-weight: 700;
+}
+.card {
+    background-color: bisque;
+    border: 2px solid black;
+    padding: 20px 20px 20px 20px;
+    width: 300px;
+    margin: 250px;
+    margin:auto;
+
+}
+.contenedor {
+display: flex; 
+justify-content: center; 
+gap: 30px; 
+flex-wrap: wrap;
+}
+.img{
+    width: 100%; 
+    max-width: 300px;
+    border-radius: 10px;
+}
+.cambio:hover{
+    color:lavender;
+}
